@@ -14,7 +14,12 @@ app = Flask(__name__)
 with open('apis.json', 'r') as f:
     APIS_DATA = json.load(f)
 
-APIS = APIS_DATA["apis"]
+if isinstance(APIS_DATA, dict) and "apis" in APIS_DATA:
+    APIS = APIS_DATA["apis"]
+elif isinstance(APIS_DATA, list):
+    APIS = APIS_DATA
+else:
+    APIS = []
 
 def send_single_request(api_config, phone_number):
     """Send request to single API"""
