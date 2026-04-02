@@ -1,0 +1,582 @@
+{
+  "apis": [
+    {
+      "name": "1MG Voice Call",
+      "url": "https://www.1mg.com/auth_api/v6/create_token",
+      "method": "POST",
+      "headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "User-Agent": "okhttp/3.9.1",
+        "X-Forwarded-For": "103.106.8.104"
+      },
+      "data": "{\"number\":\"{phone}\",\"is_corporate_user\":false,\"otp_on_call\":true}"
+    },
+    {
+      "name": "A23 Games",
+      "url": "https://pfapi.a23games.in/a23user/signup_by_mobile_otp/v2",
+      "method": "POST",
+      "headers": {
+        "Content-Type": "application/json",
+        "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36",
+        "X-Forwarded-For": "103.106.8.104"
+      },
+      "data": "{\"mobile\":\"{phone}\",\"device_id\":\"android123\",\"model\":\"Google,Android SDK built for x86,10\"}"
+    },
+    {
+      "name": "Animall",
+      "url": "https://animall.in/zap/auth/login",
+      "method": "POST",
+      "headers": {
+        "Content-Type": "application/json",
+        "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36",
+        "X-Forwarded-For": "103.106.8.104"
+      },
+      "data": "{\"phone\":\"{phone}\",\"signupPlatform\":\"NATIVE_ANDROID\"}"
+    },
+    {
+      "name": "AstroSage",
+      "url": "https://vartaapi.astrosage.com/sdk/registerAS?operation_name=signup&countrycode=91&pkgname=com.ojassoft.astrosage&appversion=23.7&lang=en&deviceid=android123&regsource=AK_Varta%20user%20app&key=-787506999&phoneno={phone}",
+      "method": "GET",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36",
+        "X-Forwarded-For": "103.106.8.104"
+      },
+      "data": null
+    },
+    {
+      "name": "BigCash",
+      "url": "https://www.bigcash.live/sendsms.php?mobile={phone}&ip=192.168.1.1",
+      "method": "GET",
+      "headers": {
+        "Referer": "https://www.bigcash.live/games/poker",
+        "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36",
+        "X-Forwarded-For": "103.106.8.104"
+      },
+      "data": null
+    },
+    {
+      "name": "CodFirm",
+      "url": "https://api.codfirm.in/api/customers/login/otp?medium=sms&phoneNumber=%2B91{phone}&email=&storeUrl=bellavita1.myshopify.com",
+      "method": "GET",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36",
+        "X-Forwarded-For": "103.106.8.104"
+      },
+      "data": null
+    },
+    {
+      "name": "ConfirmTkt",
+      "url": "https://securedapi.confirmtkt.com/api/platform/registerOutput?mobileNumber={phone}",
+      "method": "GET",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36",
+        "X-Forwarded-For": "103.106.8.104"
+      },
+      "data": null
+    },
+    {
+      "name": "Country Delight",
+      "url": "https://api.countrydelight.in/api/v1/customer/requestOtp",
+      "method": "POST",
+      "headers": {
+        "Content-Type": "application/json",
+        "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36",
+        "X-Forwarded-For": "103.106.8.104"
+      },
+      "data": "{\"mobile\":\"{phone}\",\"platform\":\"Android\",\"mode\":\"new_user\"}"
+    },
+    {
+      "name": "Dayco India",
+      "url": "https://ekyc.daycoindia.com/api/nscript_functions.php",
+      "method": "POST",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36",
+        "Content-Type": "application/x-www-form-urlencoded; charset=UTF-8",
+        "X-Forwarded-For": "103.106.8.104"
+      },
+      "data": "api=send_otp&brand=dayco&mob={phone}&resend_otp=resend_otp"
+    },
+    {
+      "name": "Doubtnut",
+      "url": "https://api.doubtnut.com/v4/student/login",
+      "method": "POST",
+      "headers": {
+        "content-type": "application/json; charset=utf-8",
+        "user-agent": "okhttp/5.0.0-alpha.2",
+        "X-Forwarded-For": "103.106.8.104"
+      },
+      "data": "{\"phone_number\":\"{phone}\",\"language\":\"en\",\"udid\":\"b751fb63c0ae17ba\"}"
+    },
+    {
+      "name": "Entri",
+      "url": "https://entri.app/api/v3/users/check-phone/",
+      "method": "POST",
+      "headers": {
+        "Content-Type": "application/json",
+        "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36",
+        "X-Forwarded-For": "103.106.8.104"
+      },
+      "data": "{\"phone\":\"{phone}\"}"
+    },
+    {
+      "name": "GoKwik",
+      "url": "https://gkx.gokwik.co/v3/gkstrict/auth/otp/send",
+      "method": "POST",
+      "headers": {
+        "Content-Type": "application/json",
+        "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36",
+        "X-Forwarded-For": "103.106.8.104"
+      },
+      "data": "{\"phone\":\"{phone}\",\"country\":\"in\"}"
+    },
+    {
+      "name": "GoPink Cabs",
+      "url": "https://www.gopinkcabs.com/app/cab/customer/login_admin_code.php",
+      "method": "POST",
+      "headers": {
+        "Content-Type": "application/x-www-form-urlencoded; charset=UTF-8",
+        "User-Agent": "Mozilla/5.0 (Linux; Android 13; RMX3081 Build/RKQ1.211119.001) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/131.0.6778.135 Mobile Safari/537.36",
+        "X-Forwarded-For": "103.106.8.104"
+      },
+      "data": "check_mobile_number=1&contact={phone}"
+    },
+    {
+      "name": "Goibibo Voice Call",
+      "url": "https://www.goibibo.com/user/voice-otp/generate/",
+      "method": "POST",
+      "headers": {
+        "Content-Type": "application/json",
+        "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36",
+        "X-Forwarded-For": "103.106.8.104"
+      },
+      "data": "{\"phone\":\"{phone}\"}"
+    },
+    {
+      "name": "HealthMug",
+      "url": "https://api.healthmug.com/account/createotp",
+      "method": "POST",
+      "headers": {
+        "Content-Type": "application/json",
+        "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36",
+        "X-Forwarded-For": "103.106.8.104"
+      },
+      "data": "{\"mobile\":\"{phone}\"}"
+    },
+    {
+      "name": "Housing.com",
+      "url": "https://login.housing.com/api/v2/send-otp",
+      "method": "POST",
+      "headers": {
+        "Content-Type": "application/json",
+        "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36",
+        "X-Forwarded-For": "103.106.8.104"
+      },
+      "data": "{\"phone\":\"{phone}\",\"country_url_name\":\"in\"}"
+    },
+    {
+      "name": "Hungama OTP",
+      "url": "https://communication.api.hungama.com/v1/communication/otp",
+      "method": "POST",
+      "headers": {
+        "Content-Type": "application/json",
+        "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36",
+        "X-Forwarded-For": "103.106.8.104"
+      },
+      "data": "{\"mobileNo\":\"{phone}\",\"countryCode\":\"+91\",\"appCode\":\"un\",\"messageId\":\"1\",\"subject\":\"Register\",\"device\":\"web\",\"variant\":\"v1\",\"templateCode\":1}"
+    },
+    {
+      "name": "Lending Plate",
+      "url": "https://lendingplate.com/api.php",
+      "method": "POST",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36",
+        "Content-Type": "application/x-www-form-urlencoded; charset=UTF-8",
+        "X-Forwarded-For": "103.106.8.104"
+      },
+      "data": "mobiles={phone}&resend=Resend&clickcount=3"
+    },
+    {
+      "name": "Lifestyle Stores",
+      "url": "https://www.lifestylestores.com/in/en/mobilelogin/sendOTP",
+      "method": "POST",
+      "headers": {
+        "Content-Type": "application/json",
+        "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36",
+        "X-Forwarded-For": "103.106.8.104"
+      },
+      "data": "{\"signInMobile\":\"{phone}\",\"channel\":\"sms\"}"
+    },
+    {
+      "name": "MamaEarth",
+      "url": "https://auth.mamaearth.in/v1/auth/initiate-signup",
+      "method": "POST",
+      "headers": {
+        "Content-Type": "application/json",
+        "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36",
+        "X-Forwarded-For": "103.106.8.104"
+      },
+      "data": "{\"mobile\":\"{phone}\"}"
+    },
+    {
+      "name": "Moglix",
+      "url": "https://apinew.moglix.com/nodeApi/v1/login/sendOTP",
+      "method": "POST",
+      "headers": {
+        "Content-Type": "application/json",
+        "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36",
+        "X-Forwarded-For": "103.106.8.104"
+      },
+      "data": "{\"mobile\":\"{phone}\",\"buildVersion\":\"24.0\"}"
+    },
+    {
+      "name": "Mpokket",
+      "url": "https://web-api.mpokket.in/registration/sendOtp",
+      "method": "POST",
+      "headers": {
+        "Content-Type": "application/json",
+        "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36",
+        "X-Forwarded-For": "103.106.8.104"
+      },
+      "data": "{\"mobile\":\"{phone}\"}"
+    },
+    {
+      "name": "MyHubble Money",
+      "url": "https://api.myhubble.money/v1/auth/otp/generate",
+      "method": "POST",
+      "headers": {
+        "Content-Type": "application/json",
+        "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36",
+        "X-Forwarded-For": "103.106.8.104"
+      },
+      "data": "{\"phoneNumber\":\"{phone}\",\"channel\":\"SMS\"}"
+    },
+    {
+      "name": "NewMe",
+      "url": "https://prodapi.newme.asia/web/otp/request",
+      "method": "POST",
+      "headers": {
+        "Content-Type": "application/json",
+        "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36",
+        "X-Forwarded-For": "103.106.8.104"
+      },
+      "data": "{\"mobile_number\":\"{phone}\",\"resend_otp_request\":true}"
+    },
+    {
+      "name": "NoBroker SMS",
+      "url": "https://www.nobroker.in/api/v3/account/otp/send",
+      "method": "POST",
+      "headers": {
+        "Content-Type": "application/x-www-form-urlencoded",
+        "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36",
+        "X-Forwarded-For": "103.106.8.104"
+      },
+      "data": "phone={phone}&countryCode=IN"
+    },
+    {
+      "name": "PenPencil",
+      "url": "https://api.penpencil.co/v1/users/resend-otp?smsType=1",
+      "method": "POST",
+      "headers": {
+        "content-type": "application/json; charset=utf-8",
+        "user-agent": "okhttp/3.9.1",
+        "X-Forwarded-For": "103.106.8.104"
+      },
+      "data": "{\"organizationId\":\"5eb393ee95fab7468a79d189\",\"mobile\":\"{phone}\"}"
+    },
+    {
+      "name": "PenPencil V3",
+      "url": "https://xylem-api.penpencil.co/v1/users/register/64254d66be2a390018e6d348",
+      "method": "POST",
+      "headers": {
+        "Content-Type": "application/json",
+        "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36",
+        "X-Forwarded-For": "103.106.8.104"
+      },
+      "data": "{\"mobile\":\"{phone}\"}"
+    },
+    {
+      "name": "ServeTel",
+      "url": "https://api.servetel.in/v1/auth/otp",
+      "method": "POST",
+      "headers": {
+        "Content-Type": "application/x-www-form-urlencoded; charset=utf-8",
+        "User-Agent": "Dalvik/2.1.0 (Linux; U; Android 13; Infinix X671B Build/TP1A.220624.014)",
+        "X-Forwarded-For": "103.106.8.104"
+      },
+      "data": "mobile_number={phone}"
+    },
+    {
+      "name": "Shemaroome",
+      "url": "https://www.shemaroome.com/users/resend_otp",
+      "method": "POST",
+      "headers": {
+        "Content-Type": "application/x-www-form-urlencoded; charset=UTF-8",
+        "User-Agent": "Mozilla/5.0 (Linux; Android 13; RMX3081 Build/RKQ1.211119.001) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/131.0.6778.135 Mobile Safari/537.36",
+        "X-Forwarded-For": "103.106.8.104"
+      },
+      "data": "mobile_no=%2B91{phone}"
+    },
+    {
+      "name": "ShipRocket",
+      "url": "https://sr-wave-api.shiprocket.in/v1/customer/auth/otp/send",
+      "method": "POST",
+      "headers": {
+        "Content-Type": "application/json",
+        "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36",
+        "X-Forwarded-For": "103.106.8.104"
+      },
+      "data": "{\"mobileNumber\":\"{phone}\"}"
+    },
+    {
+      "name": "Smytten",
+      "url": "https://route.smytten.com/discover_user/NewDeviceDetails/addNewOtpCode",
+      "method": "POST",
+      "headers": {
+        "Content-Type": "application/json",
+        "User-Agent": "Mozilla/5.0 (Linux; Android 13; RMX3081 Build/RKQ1.211119.001) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/131.0.6778.135 Mobile Safari/537.36",
+        "X-Forwarded-For": "103.106.8.104"
+      },
+      "data": "{\"phone\":\"{phone}\",\"email\":\"sdhabai09@gmail.com\"}"
+    },
+    {
+      "name": "Snapmint",
+      "url": "https://api.snapmint.com/v1/public/sign_up",
+      "method": "POST",
+      "headers": {
+        "Content-Type": "application/json",
+        "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36",
+        "X-Forwarded-For": "103.106.8.104"
+      },
+      "data": "{\"phone\":\"{phone}\"}"
+    },
+    {
+      "name": "Swiggy Call Verification",
+      "url": "https://profile.swiggy.com/api/v3/app/request_call_verification",
+      "method": "POST",
+      "headers": {
+        "content-type": "application/json; charset=utf-8",
+        "user-agent": "Swiggy-Android",
+        "X-Forwarded-For": "103.106.8.104"
+      },
+      "data": "{\"mobile\":\"{phone}\"}"
+    },
+    {
+      "name": "Swipe",
+      "url": "https://app.getswipe.in/api/user/mobile_login",
+      "method": "POST",
+      "headers": {
+        "Content-Type": "application/json",
+        "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36",
+        "X-Forwarded-For": "103.106.8.104"
+      },
+      "data": "{\"mobile\":\"{phone}\",\"resend\":true}"
+    },
+    {
+      "name": "Tata Capital Business",
+      "url": "https://businessloan.tatacapital.com/CLIPServices/otp/services/generateOtp",
+      "method": "POST",
+      "headers": {
+        "Content-Type": "application/json",
+        "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36",
+        "X-Forwarded-For": "103.106.8.104"
+      },
+      "data": "{\"mobileNumber\":\"{phone}\",\"deviceOs\":\"Android\",\"sourceName\":\"MitayeFaasleWebsite\"}"
+    },
+    {
+      "name": "Tata Capital Voice Call",
+      "url": "https://mobapp.tatacapital.com/DLPDelegator/authentication/mobile/v0.1/sendOtpOnVoice",
+      "method": "POST",
+      "headers": {
+        "Content-Type": "application/json",
+        "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36",
+        "X-Forwarded-For": "103.106.8.104"
+      },
+      "data": "{\"phone\":\"{phone}\",\"applSource\":\"\",\"isOtpViaCallAtLogin\":\"true\"}"
+    },
+    {
+      "name": "Univest",
+      "url": "https://api.univest.in/api/auth/send-otp?type=web4&countryCode=91&contactNumber={phone}",
+      "method": "GET",
+      "headers": {
+        "User-Agent": "okhttp/3.9.1",
+        "X-Forwarded-For": "103.106.8.104"
+      },
+      "data": null
+    },
+    {
+      "name": "Vyapar",
+      "url": "https://vyaparapp.in/api/ftu/v3/send/otp?country_code=91&mobile={phone}",
+      "method": "GET",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36",
+        "X-Forwarded-For": "103.106.8.104"
+      },
+      "data": null
+    },
+    {
+      "name": "Wellness Forever",
+      "url": "https://paalam.wellnessforever.in/crm/v2/firstRegisterCustomer",
+      "method": "POST",
+      "headers": {
+        "Content-Type": "application/x-www-form-urlencoded",
+        "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36",
+        "X-Forwarded-For": "103.106.8.104"
+      },
+      "data": "method=firstRegisterApi&data={\"customerMobile\":\"{phone}\",\"generateOtp\":\"true\"}"
+    },
+    {
+      "name": "WorkIndia",
+      "url": "https://api.workindia.in/api/candidate/profile/login/verify-number/?mobile_no={phone}&version_number=623",
+      "method": "GET",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36",
+        "X-Forwarded-For": "103.106.8.104"
+      },
+      "data": null
+    },
+    {
+      "name": "Zomato Voice Call",
+      "url": "https://www.zomato.com/php/o2_api_handler.php",
+      "method": "POST",
+      "headers": {
+        "Content-Type": "application/x-www-form-urlencoded",
+        "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36",
+        "X-Forwarded-For": "103.106.8.104"
+      },
+      "data": "phone={phone}&type=voice"
+    }, 
+    {
+      "name": "Airtel",
+      "url": "https://www.airtel.in/s/shopselfcare/getotp",
+      "method": "POST",
+      "headers": {
+        "Content-Type": "application/json",
+        "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36",
+        "X-Forwarded-For": "103.106.8.104"
+      },
+      "data": "{\"mobileNo\":\"{phone}\"}"
+    },
+    {
+      "name": "Amul India",
+      "url": "https://www.amul.com/api/v2/otp/send",
+      "method": "POST",
+      "headers": {
+        "Content-Type": "application/json",
+        "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36",
+        "X-Forwarded-For": "103.106.8.104"
+      },
+      "data": "{\"mobile\":\"{phone}\"}"
+    },
+    {
+      "name": "Asus India",
+      "url": "https://www.asus.com/in/api/v2/otp/send",
+      "method": "POST",
+      "headers": {
+        "Content-Type": "application/json",
+        "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36",
+        "X-Forwarded-For": "103.106.8.104"
+      },
+      "data": "{\"phone\":\"{phone}\"}"
+    },
+    {
+      "name": "Blue Star",
+      "url": "https://www.bluestarindia.com/api/auth/otp",
+      "method": "POST",
+      "headers": {
+        "Content-Type": "application/json",
+        "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36",
+        "X-Forwarded-For": "103.106.8.104"
+      },
+      "data": "{\"mobile\":\"{phone}\"}"
+    },
+    {
+      "name": "Haldiram's",
+      "url": "https://www.haldiram.com/api/v2/otp/send",
+      "method": "POST",
+      "headers": {
+        "Content-Type": "application/json",
+        "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36",
+        "X-Forwarded-For": "103.106.8.104"
+      },
+      "data": "{\"mobile\":\"{phone}\"}"
+    },
+    {
+      "name": "Havells",
+      "url": "https://www.havells.com/api/v2/otp/send",
+      "method": "POST",
+      "headers": {
+        "Content-Type": "application/json",
+        "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36",
+        "X-Forwarded-For": "103.106.8.104"
+      },
+      "data": "{\"phone\":\"{phone}\"}"
+    },
+    {
+      "name": "Jio",
+      "url": "https://www.jio.com/selfcare/login/sendOtp",
+      "method": "POST",
+      "headers": {
+        "Content-Type": "application/json",
+        "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36",
+        "X-Forwarded-For": "103.106.8.104"
+      },
+      "data": "{\"mobile\":\"{phone}\"}"
+    },
+    {
+      "name": "Lenovo India",
+      "url": "https://www.lenovo.com/in/en/api/auth/otp",
+      "method": "POST",
+      "headers": {
+        "Content-Type": "application/json",
+        "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36",
+        "X-Forwarded-For": "103.106.8.104"
+      },
+      "data": "{\"mobile\":\"{phone}\"}"
+    },
+    {
+      "name": "Mamaearth",
+      "url": "https://www.mamaearth.in/api/v2/otp/send",
+      "method": "POST",
+      "headers": {
+        "Content-Type": "application/json",
+        "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36",
+        "X-Forwarded-For": "103.106.8.104"
+      },
+      "data": "{\"phone\":\"{phone}\"}"
+    },
+    {
+      "name": "Marico",
+      "url": "https://www.marico.com/api/v2/otp/send",
+      "method": "POST",
+      "headers": {
+        "Content-Type": "application/json",
+        "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36",
+        "X-Forwarded-For": "103.106.8.104"
+      },
+      "data": "{\"mobile\":\"{phone}\"}"
+    },
+    {
+      "name": "Nokia India",
+      "url": "https://www.nokia.com/in/api/auth/otp",
+      "method": "POST",
+      "headers": {
+        "Content-Type": "application/json",
+        "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36",
+        "X-Forwarded-For": "103.106.8.104"
+      },
+      "data": "{\"mobile\":\"{phone}\"}"
+    },
+    {
+      "name": "Zomato",
+      "url": "https://www.zomato.com/php/oauth_phone",
+      "method": "POST",
+      "headers": {
+        "Content-Type": "application/json",
+        "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36",
+        "X-Forwarded-For": "103.106.8.104"
+      },
+      "data": "{\"phone\":\"{phone}\"}"
+    }
+  ]
+}
+
